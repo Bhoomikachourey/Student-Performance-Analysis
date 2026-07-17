@@ -14,7 +14,7 @@ This project analyzes factors affecting student academic performance using Pytho
 
 ## Dashboard
 
-![Dashboard](dashboard.png)
+![Dashboard](DashBoard.png)
 
 ## Key Insights
 
